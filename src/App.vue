@@ -136,7 +136,7 @@ export default {
       messageType: 'success', // 'success' or 'error'
       
       // API base URL - change this to your backend URL
-      apiUrl: 'http://localhost:5000/api/tasks'
+      apiUrl: `${process.env.VUE_APP_API_URL || 'http://localhost:5000'}/api/tasks`
     };
   },
   
